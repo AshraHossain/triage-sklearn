@@ -1,0 +1,5 @@
+services:
+  triage:
+    build: .
+    volumes:
+      - ./results:/app/results

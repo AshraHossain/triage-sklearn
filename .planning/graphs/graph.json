@@ -1,0 +1,3419 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "cli.py",
+      "file_type": "code",
+      "source_file": "cli.py",
+      "source_location": "L1",
+      "id": "cli_py",
+      "community": 10,
+      "norm_label": "cli.py"
+    },
+    {
+      "label": "setup_logging()",
+      "file_type": "code",
+      "source_file": "cli.py",
+      "source_location": "L36",
+      "id": "triage_sklearn_cli_setup_logging",
+      "community": 10,
+      "norm_label": "setup_logging()"
+    },
+    {
+      "label": "parse_args()",
+      "file_type": "code",
+      "source_file": "cli.py",
+      "source_location": "L44",
+      "id": "triage_sklearn_cli_parse_args",
+      "community": 10,
+      "norm_label": "parse_args()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "cli.py",
+      "source_location": "L64",
+      "id": "triage_sklearn_cli_main",
+      "community": 10,
+      "norm_label": "main()"
+    },
+    {
+      "label": "Cost-Sensitive Triage CLI \u2014 scikit-learn Portfolio Version  This is the producti",
+      "file_type": "rationale",
+      "source_file": "cli.py",
+      "source_location": "L1",
+      "id": "triage_sklearn_cli_rationale_1",
+      "community": 10,
+      "norm_label": "cost-sensitive triage cli \u2014 scikit-learn portfolio version  this is the producti"
+    },
+    {
+      "label": "dossier_parser.py",
+      "file_type": "code",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L1",
+      "id": "features_dossier_parser_py",
+      "community": 6,
+      "norm_label": "dossier_parser.py"
+    },
+    {
+      "label": "DossierRules",
+      "file_type": "code",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L16",
+      "id": "features_dossier_parser_dossierrules",
+      "community": 6,
+      "norm_label": "dossierrules"
+    },
+    {
+      "label": ".get_cost_matrix()",
+      "file_type": "code",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L55",
+      "id": "features_dossier_parser_dossierrules_get_cost_matrix",
+      "community": 6,
+      "norm_label": ".get_cost_matrix()"
+    },
+    {
+      "label": ".to_dict()",
+      "file_type": "code",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L74",
+      "id": "features_dossier_parser_dossierrules_to_dict",
+      "community": 6,
+      "norm_label": ".to_dict()"
+    },
+    {
+      "label": "parse_dossier()",
+      "file_type": "code",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L95",
+      "id": "features_dossier_parser_parse_dossier",
+      "community": 6,
+      "norm_label": "parse_dossier()"
+    },
+    {
+      "label": "Long Context adjudication dossier parser. Extracts triage rules from a 50k+ toke",
+      "file_type": "rationale",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L1",
+      "id": "features_dossier_parser_rationale_1",
+      "community": 6,
+      "norm_label": "long context adjudication dossier parser. extracts triage rules from a 50k+ toke"
+    },
+    {
+      "label": "Extracted rules from adjudication dossier.",
+      "file_type": "rationale",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L17",
+      "id": "features_dossier_parser_rationale_17",
+      "community": 6,
+      "norm_label": "extracted rules from adjudication dossier."
+    },
+    {
+      "label": "Build asymmetric cost matrix as nested list.         cost[i][j] = cost of predic",
+      "file_type": "rationale",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L56",
+      "id": "features_dossier_parser_rationale_56",
+      "community": 6,
+      "norm_label": "build asymmetric cost matrix as nested list.         cost[i][j] = cost of predic"
+    },
+    {
+      "label": "Extract triage rules from 50k-token adjudication dossier.     Rules are scattere",
+      "file_type": "rationale",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L96",
+      "id": "features_dossier_parser_rationale_96",
+      "community": 6,
+      "norm_label": "extract triage rules from 50k-token adjudication dossier.     rules are scattere"
+    },
+    {
+      "label": "report_generator.py",
+      "file_type": "code",
+      "source_file": "features/report_generator.py",
+      "source_location": "L1",
+      "id": "features_report_generator_py",
+      "community": 2,
+      "norm_label": "report_generator.py"
+    },
+    {
+      "label": "CaseScore",
+      "file_type": "code",
+      "source_file": "features/report_generator.py",
+      "source_location": "L22",
+      "id": "features_report_generator_casescore",
+      "community": 2,
+      "norm_label": "casescore"
+    },
+    {
+      "label": ".to_dict()",
+      "file_type": "code",
+      "source_file": "features/report_generator.py",
+      "source_location": "L35",
+      "id": "features_report_generator_casescore_to_dict",
+      "community": 2,
+      "norm_label": ".to_dict()"
+    },
+    {
+      "label": "TriageReportGenerator",
+      "file_type": "code",
+      "source_file": "features/report_generator.py",
+      "source_location": "L48",
+      "id": "features_report_generator_triagereportgenerator",
+      "community": 2,
+      "norm_label": "triagereportgenerator"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "features/report_generator.py",
+      "source_location": "L51",
+      "id": "features_report_generator_triagereportgenerator_init",
+      "community": 2,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".score()",
+      "file_type": "code",
+      "source_file": "features/report_generator.py",
+      "source_location": "L56",
+      "id": "features_report_generator_triagereportgenerator_score",
+      "community": 2,
+      "norm_label": ".score()"
+    },
+    {
+      "label": ".write_json()",
+      "file_type": "code",
+      "source_file": "features/report_generator.py",
+      "source_location": "L141",
+      "id": "features_report_generator_triagereportgenerator_write_json",
+      "community": 2,
+      "norm_label": ".write_json()"
+    },
+    {
+      "label": ".write_csv()",
+      "file_type": "code",
+      "source_file": "features/report_generator.py",
+      "source_location": "L167",
+      "id": "features_report_generator_triagereportgenerator_write_csv",
+      "community": 2,
+      "norm_label": ".write_csv()"
+    },
+    {
+      "label": ".plot_diagnostics()",
+      "file_type": "code",
+      "source_file": "features/report_generator.py",
+      "source_location": "L188",
+      "id": "features_report_generator_triagereportgenerator_plot_diagnostics",
+      "community": 2,
+      "norm_label": ".plot_diagnostics()"
+    },
+    {
+      "label": "Triage report generator. Scores and ranks held-out cases by predicted severity a",
+      "file_type": "rationale",
+      "source_file": "features/report_generator.py",
+      "source_location": "L1",
+      "id": "features_report_generator_rationale_1",
+      "community": 2,
+      "norm_label": "triage report generator. scores and ranks held-out cases by predicted severity a"
+    },
+    {
+      "label": "Scored and ranked triage case.",
+      "file_type": "rationale",
+      "source_file": "features/report_generator.py",
+      "source_location": "L23",
+      "id": "features_report_generator_rationale_23",
+      "community": 2,
+      "norm_label": "scored and ranked triage case."
+    },
+    {
+      "label": "Generate ranked triage reports from model predictions.",
+      "file_type": "rationale",
+      "source_file": "features/report_generator.py",
+      "source_location": "L49",
+      "id": "features_report_generator_rationale_49",
+      "community": 2,
+      "norm_label": "generate ranked triage reports from model predictions."
+    },
+    {
+      "label": "Score all cases and return ranked list.",
+      "file_type": "rationale",
+      "source_file": "features/report_generator.py",
+      "source_location": "L62",
+      "id": "features_report_generator_rationale_62",
+      "community": 2,
+      "norm_label": "score all cases and return ranked list."
+    },
+    {
+      "label": "Write full triage report as JSON.",
+      "file_type": "rationale",
+      "source_file": "features/report_generator.py",
+      "source_location": "L142",
+      "id": "features_report_generator_rationale_142",
+      "community": 2,
+      "norm_label": "write full triage report as json."
+    },
+    {
+      "label": "Generate diagnostic plots.",
+      "file_type": "rationale",
+      "source_file": "features/report_generator.py",
+      "source_location": "L189",
+      "id": "features_report_generator_rationale_189",
+      "community": 2,
+      "norm_label": "generate diagnostic plots."
+    },
+    {
+      "label": "model_pipeline.py",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L1",
+      "id": "features_model_pipeline_py",
+      "community": 0,
+      "norm_label": "model_pipeline.py"
+    },
+    {
+      "label": "TriagePreprocessor",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L34",
+      "id": "features_model_pipeline_triagepreprocessor",
+      "community": 0,
+      "norm_label": "triagepreprocessor"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L39",
+      "id": "features_model_pipeline_triagepreprocessor_init",
+      "community": 0,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".fit_transform()",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L45",
+      "id": "features_model_pipeline_triagepreprocessor_fit_transform",
+      "community": 8,
+      "norm_label": ".fit_transform()"
+    },
+    {
+      "label": ".transform()",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L92",
+      "id": "features_model_pipeline_triagepreprocessor_transform",
+      "community": 8,
+      "norm_label": ".transform()"
+    },
+    {
+      "label": "._encode_labels()",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L116",
+      "id": "features_model_pipeline_triagepreprocessor_encode_labels",
+      "community": 8,
+      "norm_label": "._encode_labels()"
+    },
+    {
+      "label": "._apply_dossier_params()",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L122",
+      "id": "features_model_pipeline_triagepreprocessor_apply_dossier_params",
+      "community": 8,
+      "norm_label": "._apply_dossier_params()"
+    },
+    {
+      "label": "compute_cost_weights()",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L143",
+      "id": "features_model_pipeline_compute_cost_weights",
+      "community": 3,
+      "norm_label": "compute_cost_weights()"
+    },
+    {
+      "label": "TriageModelTrainer",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L174",
+      "id": "features_model_pipeline_triagemodeltrainer",
+      "community": 0,
+      "norm_label": "triagemodeltrainer"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L179",
+      "id": "features_model_pipeline_triagemodeltrainer_init",
+      "community": 0,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": "._get_candidates()",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L185",
+      "id": "features_model_pipeline_triagemodeltrainer_get_candidates",
+      "community": 3,
+      "norm_label": "._get_candidates()"
+    },
+    {
+      "label": ".train()",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L211",
+      "id": "features_model_pipeline_triagemodeltrainer_train",
+      "community": 3,
+      "norm_label": ".train()"
+    },
+    {
+      "label": ".train_best()",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L245",
+      "id": "features_model_pipeline_triagemodeltrainer_train_best",
+      "community": 3,
+      "norm_label": ".train_best()"
+    },
+    {
+      "label": ".cross_validate_model()",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L283",
+      "id": "features_model_pipeline_triagemodeltrainer_cross_validate_model",
+      "community": 3,
+      "norm_label": ".cross_validate_model()"
+    },
+    {
+      "label": ".evaluate()",
+      "file_type": "code",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L315",
+      "id": "features_model_pipeline_triagemodeltrainer_evaluate",
+      "community": 0,
+      "norm_label": ".evaluate()"
+    },
+    {
+      "label": "Cost-sensitive triage model pipeline using scikit-learn. Implements: feature pre",
+      "file_type": "rationale",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L1",
+      "id": "features_model_pipeline_rationale_1",
+      "community": 0,
+      "norm_label": "cost-sensitive triage model pipeline using scikit-learn. implements: feature pre"
+    },
+    {
+      "label": "Applies dossier-defined normalization and exclusion rules.",
+      "file_type": "rationale",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L35",
+      "id": "features_model_pipeline_rationale_35",
+      "community": 0,
+      "norm_label": "applies dossier-defined normalization and exclusion rules."
+    },
+    {
+      "label": "Fit preprocessor on training data and transform.         Returns (X, y) arrays.",
+      "file_type": "rationale",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L50",
+      "id": "features_model_pipeline_rationale_50",
+      "community": 8,
+      "norm_label": "fit preprocessor on training data and transform.         returns (x, y) arrays."
+    },
+    {
+      "label": "Transform new data using fitted preprocessor.",
+      "file_type": "rationale",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L97",
+      "id": "features_model_pipeline_rationale_97",
+      "community": 8,
+      "norm_label": "transform new data using fitted preprocessor."
+    },
+    {
+      "label": "Encode labels using dossier-defined precedence order.",
+      "file_type": "rationale",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L117",
+      "id": "features_model_pipeline_rationale_117",
+      "community": 8,
+      "norm_label": "encode labels using dossier-defined precedence order."
+    },
+    {
+      "label": "Apply dossier-defined min/max normalization to known features.",
+      "file_type": "rationale",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L123",
+      "id": "features_model_pipeline_rationale_123",
+      "community": 8,
+      "norm_label": "apply dossier-defined min/max normalization to known features."
+    },
+    {
+      "label": "Compute per-sample weights from dossier cost matrix.     Higher-severity classes",
+      "file_type": "rationale",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L147",
+      "id": "features_model_pipeline_rationale_147",
+      "community": 3,
+      "norm_label": "compute per-sample weights from dossier cost matrix.     higher-severity classes"
+    },
+    {
+      "label": "Trains and evaluates cost-sensitive triage classifiers.",
+      "file_type": "rationale",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L175",
+      "id": "features_model_pipeline_rationale_175",
+      "community": 0,
+      "norm_label": "trains and evaluates cost-sensitive triage classifiers."
+    },
+    {
+      "label": "Train a single model with cost-sensitive sample weights.",
+      "file_type": "rationale",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L217",
+      "id": "features_model_pipeline_rationale_217",
+      "community": 3,
+      "norm_label": "train a single model with cost-sensitive sample weights."
+    },
+    {
+      "label": "Train all candidate models and select best by cost-weighted F1.         Returns",
+      "file_type": "rationale",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L251",
+      "id": "features_model_pipeline_rationale_251",
+      "community": 3,
+      "norm_label": "train all candidate models and select best by cost-weighted f1.         returns"
+    },
+    {
+      "label": "Full cross-validation with multiple metrics.",
+      "file_type": "rationale",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L289",
+      "id": "features_model_pipeline_rationale_289",
+      "community": 3,
+      "norm_label": "full cross-validation with multiple metrics."
+    },
+    {
+      "label": "Evaluate trained model. Returns comprehensive metrics dict.",
+      "file_type": "rationale",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L320",
+      "id": "features_model_pipeline_rationale_320",
+      "community": 0,
+      "norm_label": "evaluate trained model. returns comprehensive metrics dict."
+    },
+    {
+      "label": "generate_fixtures.py",
+      "file_type": "code",
+      "source_file": "scripts/generate_fixtures.py",
+      "source_location": "L1",
+      "id": "scripts_generate_fixtures_py",
+      "community": 11,
+      "norm_label": "generate_fixtures.py"
+    },
+    {
+      "label": "make_case()",
+      "file_type": "code",
+      "source_file": "scripts/generate_fixtures.py",
+      "source_location": "L115",
+      "id": "scripts_generate_fixtures_make_case",
+      "community": 11,
+      "norm_label": "make_case()"
+    },
+    {
+      "label": "write_csv()",
+      "file_type": "code",
+      "source_file": "scripts/generate_fixtures.py",
+      "source_location": "L135",
+      "id": "scripts_generate_fixtures_write_csv",
+      "community": 11,
+      "norm_label": "write_csv()"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L1",
+      "id": "tests_init_py",
+      "community": 9,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "make_df()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L61",
+      "id": "tests_init_make_df",
+      "community": 9,
+      "norm_label": "make_df()"
+    },
+    {
+      "label": "rules()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L83",
+      "id": "tests_init_rules",
+      "community": 6,
+      "norm_label": "rules()"
+    },
+    {
+      "label": "train_df()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L88",
+      "id": "tests_init_train_df",
+      "community": 9,
+      "norm_label": "train_df()"
+    },
+    {
+      "label": "test_df()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L93",
+      "id": "tests_init_test_df",
+      "community": 9,
+      "norm_label": "test_df()"
+    },
+    {
+      "label": "TestDossierParser",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L101",
+      "id": "tests_init_testdossierparser",
+      "community": 1,
+      "norm_label": "testdossierparser"
+    },
+    {
+      "label": ".test_parses_version()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L103",
+      "id": "tests_init_testdossierparser_test_parses_version",
+      "community": 1,
+      "norm_label": ".test_parses_version()"
+    },
+    {
+      "label": ".test_parses_label_precedence()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L106",
+      "id": "tests_init_testdossierparser_test_parses_label_precedence",
+      "community": 1,
+      "norm_label": ".test_parses_label_precedence()"
+    },
+    {
+      "label": ".test_parses_normalization_method()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L109",
+      "id": "tests_init_testdossierparser_test_parses_normalization_method",
+      "community": 1,
+      "norm_label": ".test_parses_normalization_method()"
+    },
+    {
+      "label": ".test_parses_normalization_params()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L112",
+      "id": "tests_init_testdossierparser_test_parses_normalization_params",
+      "community": 1,
+      "norm_label": ".test_parses_normalization_params()"
+    },
+    {
+      "label": ".test_parses_fn_penalty()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L116",
+      "id": "tests_init_testdossierparser_test_parses_fn_penalty",
+      "community": 1,
+      "norm_label": ".test_parses_fn_penalty()"
+    },
+    {
+      "label": ".test_parses_fp_penalty()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L119",
+      "id": "tests_init_testdossierparser_test_parses_fp_penalty",
+      "community": 1,
+      "norm_label": ".test_parses_fp_penalty()"
+    },
+    {
+      "label": ".test_parses_critical_threshold()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L122",
+      "id": "tests_init_testdossierparser_test_parses_critical_threshold",
+      "community": 1,
+      "norm_label": ".test_parses_critical_threshold()"
+    },
+    {
+      "label": ".test_parses_high_threshold()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L125",
+      "id": "tests_init_testdossierparser_test_parses_high_threshold",
+      "community": 1,
+      "norm_label": ".test_parses_high_threshold()"
+    },
+    {
+      "label": ".test_parses_medium_threshold()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L128",
+      "id": "tests_init_testdossierparser_test_parses_medium_threshold",
+      "community": 1,
+      "norm_label": ".test_parses_medium_threshold()"
+    },
+    {
+      "label": ".test_parses_feature_weights()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L131",
+      "id": "tests_init_testdossierparser_test_parses_feature_weights",
+      "community": 1,
+      "norm_label": ".test_parses_feature_weights()"
+    },
+    {
+      "label": ".test_parses_excluded_features()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L135",
+      "id": "tests_init_testdossierparser_test_parses_excluded_features",
+      "community": 1,
+      "norm_label": ".test_parses_excluded_features()"
+    },
+    {
+      "label": ".test_parses_exception_patterns()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L139",
+      "id": "tests_init_testdossierparser_test_parses_exception_patterns",
+      "community": 1,
+      "norm_label": ".test_parses_exception_patterns()"
+    },
+    {
+      "label": ".test_parses_exception_label()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L142",
+      "id": "tests_init_testdossierparser_test_parses_exception_label",
+      "community": 1,
+      "norm_label": ".test_parses_exception_label()"
+    },
+    {
+      "label": ".test_parses_min_f1()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L145",
+      "id": "tests_init_testdossierparser_test_parses_min_f1",
+      "community": 1,
+      "norm_label": ".test_parses_min_f1()"
+    },
+    {
+      "label": ".test_defaults_on_empty()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L148",
+      "id": "tests_init_testdossierparser_test_defaults_on_empty",
+      "community": 6,
+      "norm_label": ".test_defaults_on_empty()"
+    },
+    {
+      "label": ".test_rules_extracted_count()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L153",
+      "id": "tests_init_testdossierparser_test_rules_extracted_count",
+      "community": 1,
+      "norm_label": ".test_rules_extracted_count()"
+    },
+    {
+      "label": ".test_cost_matrix_asymmetric()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L156",
+      "id": "tests_init_testdossierparser_test_cost_matrix_asymmetric",
+      "community": 1,
+      "norm_label": ".test_cost_matrix_asymmetric()"
+    },
+    {
+      "label": ".test_cost_matrix_diagonal_zero()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L161",
+      "id": "tests_init_testdossierparser_test_cost_matrix_diagonal_zero",
+      "community": 1,
+      "norm_label": ".test_cost_matrix_diagonal_zero()"
+    },
+    {
+      "label": ".test_to_dict_complete()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L166",
+      "id": "tests_init_testdossierparser_test_to_dict_complete",
+      "community": 1,
+      "norm_label": ".test_to_dict_complete()"
+    },
+    {
+      "label": "TestPreprocessor",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L179",
+      "id": "tests_init_testpreprocessor",
+      "community": 0,
+      "norm_label": "testpreprocessor"
+    },
+    {
+      "label": ".test_fit_transform_shape()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L181",
+      "id": "tests_init_testpreprocessor_test_fit_transform_shape",
+      "community": 0,
+      "norm_label": ".test_fit_transform_shape()"
+    },
+    {
+      "label": ".test_excludes_features()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L187",
+      "id": "tests_init_testpreprocessor_test_excludes_features",
+      "community": 0,
+      "norm_label": ".test_excludes_features()"
+    },
+    {
+      "label": ".test_labels_encoded_correctly()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L193",
+      "id": "tests_init_testpreprocessor_test_labels_encoded_correctly",
+      "community": 0,
+      "norm_label": ".test_labels_encoded_correctly()"
+    },
+    {
+      "label": ".test_transform_consistent()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L199",
+      "id": "tests_init_testpreprocessor_test_transform_consistent",
+      "community": 0,
+      "norm_label": ".test_transform_consistent()"
+    },
+    {
+      "label": ".test_exception_override()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L205",
+      "id": "tests_init_testpreprocessor_test_exception_override",
+      "community": 9,
+      "norm_label": ".test_exception_override()"
+    },
+    {
+      "label": ".test_output_float64()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L214",
+      "id": "tests_init_testpreprocessor_test_output_float64",
+      "community": 0,
+      "norm_label": ".test_output_float64()"
+    },
+    {
+      "label": "TestCostWeights",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L220",
+      "id": "tests_init_testcostweights",
+      "community": 3,
+      "norm_label": "testcostweights"
+    },
+    {
+      "label": ".test_output_length()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L222",
+      "id": "tests_init_testcostweights_test_output_length",
+      "community": 3,
+      "norm_label": ".test_output_length()"
+    },
+    {
+      "label": ".test_critical_higher_weight()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L227",
+      "id": "tests_init_testcostweights_test_critical_higher_weight",
+      "community": 3,
+      "norm_label": ".test_critical_higher_weight()"
+    },
+    {
+      "label": ".test_all_positive()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L232",
+      "id": "tests_init_testcostweights_test_all_positive",
+      "community": 3,
+      "norm_label": ".test_all_positive()"
+    },
+    {
+      "label": "TestModelTrainer",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L238",
+      "id": "tests_init_testmodeltrainer",
+      "community": 0,
+      "norm_label": "testmodeltrainer"
+    },
+    {
+      "label": ".test_trains_successfully()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L240",
+      "id": "tests_init_testmodeltrainer_test_trains_successfully",
+      "community": 0,
+      "norm_label": ".test_trains_successfully()"
+    },
+    {
+      "label": ".test_predicts_valid_labels()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L248",
+      "id": "tests_init_testmodeltrainer_test_predicts_valid_labels",
+      "community": 0,
+      "norm_label": ".test_predicts_valid_labels()"
+    },
+    {
+      "label": ".test_cross_validate_returns_metrics()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L259",
+      "id": "tests_init_testmodeltrainer_test_cross_validate_returns_metrics",
+      "community": 0,
+      "norm_label": ".test_cross_validate_returns_metrics()"
+    },
+    {
+      "label": ".test_evaluate_returns_metrics()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L269",
+      "id": "tests_init_testmodeltrainer_test_evaluate_returns_metrics",
+      "community": 0,
+      "norm_label": ".test_evaluate_returns_metrics()"
+    },
+    {
+      "label": ".test_total_cost_nonnegative()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L280",
+      "id": "tests_init_testmodeltrainer_test_total_cost_nonnegative",
+      "community": 0,
+      "norm_label": ".test_total_cost_nonnegative()"
+    },
+    {
+      "label": ".test_different_model_names()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L289",
+      "id": "tests_init_testmodeltrainer_test_different_model_names",
+      "community": 0,
+      "norm_label": ".test_different_model_names()"
+    },
+    {
+      "label": "TestTriageReport",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L303",
+      "id": "tests_init_testtriagereport",
+      "community": 7,
+      "norm_label": "testtriagereport"
+    },
+    {
+      "label": "._get_scored()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L305",
+      "id": "tests_init_testtriagereport_get_scored",
+      "community": 7,
+      "norm_label": "._get_scored()"
+    },
+    {
+      "label": ".test_scores_all_cases()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L315",
+      "id": "tests_init_testtriagereport_test_scores_all_cases",
+      "community": 7,
+      "norm_label": ".test_scores_all_cases()"
+    },
+    {
+      "label": ".test_sorted_by_priority_descending()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L319",
+      "id": "tests_init_testtriagereport_test_sorted_by_priority_descending",
+      "community": 7,
+      "norm_label": ".test_sorted_by_priority_descending()"
+    },
+    {
+      "label": ".test_priority_between_0_and_1()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L324",
+      "id": "tests_init_testtriagereport_test_priority_between_0_and_1",
+      "community": 7,
+      "norm_label": ".test_priority_between_0_and_1()"
+    },
+    {
+      "label": ".test_valid_triage_decisions()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L329",
+      "id": "tests_init_testtriagereport_test_valid_triage_decisions",
+      "community": 7,
+      "norm_label": ".test_valid_triage_decisions()"
+    },
+    {
+      "label": ".test_class_probabilities_sum_to_one()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L335",
+      "id": "tests_init_testtriagereport_test_class_probabilities_sum_to_one",
+      "community": 7,
+      "norm_label": ".test_class_probabilities_sum_to_one()"
+    },
+    {
+      "label": ".test_to_dict_schema()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L341",
+      "id": "tests_init_testtriagereport_test_to_dict_schema",
+      "community": 7,
+      "norm_label": ".test_to_dict_schema()"
+    },
+    {
+      "label": ".test_write_json()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L348",
+      "id": "tests_init_testtriagereport_test_write_json",
+      "community": 7,
+      "norm_label": ".test_write_json()"
+    },
+    {
+      "label": ".test_write_csv()",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L360",
+      "id": "tests_init_testtriagereport_test_write_csv",
+      "community": 7,
+      "norm_label": ".test_write_csv()"
+    },
+    {
+      "label": "Tests for cost-sensitive triage pipeline (scikit-learn version).",
+      "file_type": "rationale",
+      "source_file": "tests/__init__.py",
+      "source_location": "L1",
+      "id": "tests_init_rationale_1",
+      "community": 9,
+      "norm_label": "tests for cost-sensitive triage pipeline (scikit-learn version)."
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 4,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Cost-Sensitive Triage Trainer (scikit-learn)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "triage_sklearn_readme_cost_sensitive_triage_trainer_scikit_learn",
+      "community": 4,
+      "norm_label": "cost-sensitive triage trainer (scikit-learn)"
+    },
+    {
+      "label": "Why This Exists",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "id": "triage_sklearn_readme_why_this_exists",
+      "community": 4,
+      "norm_label": "why this exists"
+    },
+    {
+      "label": "Milestones",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L14",
+      "id": "triage_sklearn_readme_milestones",
+      "community": 4,
+      "norm_label": "milestones"
+    },
+    {
+      "label": "Quickstart",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L20",
+      "id": "triage_sklearn_readme_quickstart",
+      "community": 4,
+      "norm_label": "quickstart"
+    },
+    {
+      "label": "code:bash (pip install -r requirements.txt)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L22",
+      "id": "triage_sklearn_readme_codeblock_1",
+      "community": 4,
+      "norm_label": "code:bash (pip install -r requirements.txt)"
+    },
+    {
+      "label": "Outputs",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L38",
+      "id": "triage_sklearn_readme_outputs",
+      "community": 4,
+      "norm_label": "outputs"
+    },
+    {
+      "label": "code:block2 (results/)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L39",
+      "id": "triage_sklearn_readme_codeblock_2",
+      "community": 4,
+      "norm_label": "code:block2 (results/)"
+    },
+    {
+      "label": "Architecture",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L51",
+      "id": "triage_sklearn_readme_architecture",
+      "community": 4,
+      "norm_label": "architecture"
+    },
+    {
+      "label": "code:block3 (parse_dossier()         \u2192  DossierRules  (Long Context: 50k-)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L52",
+      "id": "triage_sklearn_readme_codeblock_3",
+      "community": 4,
+      "norm_label": "code:block3 (parse_dossier()         \u2192  dossierrules  (long context: 50k-)"
+    },
+    {
+      "label": "Cost-Sensitive Learning Approach",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L60",
+      "id": "triage_sklearn_readme_cost_sensitive_learning_approach",
+      "community": 4,
+      "norm_label": "cost-sensitive learning approach"
+    },
+    {
+      "label": "MediSense AI Connection",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L70",
+      "id": "triage_sklearn_readme_medisense_ai_connection",
+      "community": 4,
+      "norm_label": "medisense ai connection"
+    },
+    {
+      "label": "Portfolio Positioning",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L78",
+      "id": "triage_sklearn_readme_portfolio_positioning",
+      "community": 4,
+      "norm_label": "portfolio positioning"
+    },
+    {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "id": "claude_md",
+      "community": 5,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "id": "triage_sklearn_claude_claude_md",
+      "community": 5,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "Project Overview",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L5",
+      "id": "triage_sklearn_claude_project_overview",
+      "community": 5,
+      "norm_label": "project overview"
+    },
+    {
+      "label": "Commands",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L9",
+      "id": "triage_sklearn_claude_commands",
+      "community": 5,
+      "norm_label": "commands"
+    },
+    {
+      "label": "code:bash (pip install -r requirements.txt)",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L12",
+      "id": "triage_sklearn_claude_codeblock_1",
+      "community": 5,
+      "norm_label": "code:bash (pip install -r requirements.txt)"
+    },
+    {
+      "label": "code:bash (python cli.py \\)",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L18",
+      "id": "triage_sklearn_claude_codeblock_2",
+      "community": 5,
+      "norm_label": "code:bash (python cli.py \\)"
+    },
+    {
+      "label": "code:bash (pytest tests/ -v)",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L31",
+      "id": "triage_sklearn_claude_codeblock_3",
+      "community": 5,
+      "norm_label": "code:bash (pytest tests/ -v)"
+    },
+    {
+      "label": "Architecture",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L37",
+      "id": "triage_sklearn_claude_architecture",
+      "community": 5,
+      "norm_label": "architecture"
+    },
+    {
+      "label": "code:block4 (dossier.txt (50k-token document))",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L41",
+      "id": "triage_sklearn_claude_codeblock_4",
+      "community": 5,
+      "norm_label": "code:block4 (dossier.txt (50k-token document))"
+    },
+    {
+      "label": "Key modules",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L49",
+      "id": "triage_sklearn_claude_key_modules",
+      "community": 5,
+      "norm_label": "key modules"
+    },
+    {
+      "label": "Outputs (in `--output` directory)",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L62",
+      "id": "triage_sklearn_claude_outputs_in_output_directory",
+      "community": 5,
+      "norm_label": "outputs (in `--output` directory)"
+    },
+    {
+      "label": "Design Constraints",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L74",
+      "id": "triage_sklearn_claude_design_constraints",
+      "community": 5,
+      "norm_label": "design constraints"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "cli.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "cli_py",
+      "target": "triage_sklearn_cli_setup_logging",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "cli.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "cli_py",
+      "target": "triage_sklearn_cli_parse_args",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "cli.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "cli_py",
+      "target": "triage_sklearn_cli_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "cli.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "triage_sklearn_cli_rationale_1",
+      "target": "cli_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "cli.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "triage_sklearn_cli_main",
+      "target": "triage_sklearn_cli_setup_logging",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "cli.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "triage_sklearn_cli_main",
+      "target": "triage_sklearn_cli_parse_args",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "cli.py",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "triage_sklearn_cli_main",
+      "target": "features_dossier_parser_parse_dossier"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "cli.py",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "triage_sklearn_cli_main",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "cli.py",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "triage_sklearn_cli_main",
+      "target": "features_model_pipeline_triagemodeltrainer"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "cli.py",
+      "source_location": "L154",
+      "weight": 1.0,
+      "source": "triage_sklearn_cli_main",
+      "target": "features_report_generator_triagereportgenerator"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "features_dossier_parser_py",
+      "target": "features_dossier_parser_dossierrules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "features_dossier_parser_py",
+      "target": "features_dossier_parser_parse_dossier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "features_dossier_parser_rationale_1",
+      "target": "features_dossier_parser_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "features_dossier_parser_dossierrules",
+      "target": "features_dossier_parser_dossierrules_get_cost_matrix",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "features_dossier_parser_dossierrules",
+      "target": "features_dossier_parser_dossierrules_to_dict",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "features_dossier_parser_parse_dossier",
+      "target": "features_dossier_parser_dossierrules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "features_dossier_parser_rationale_17",
+      "target": "features_dossier_parser_dossierrules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L16",
+      "weight": 0.8,
+      "source": "features_report_generator_casescore",
+      "target": "features_dossier_parser_dossierrules",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L16",
+      "weight": 0.8,
+      "source": "features_report_generator_triagereportgenerator",
+      "target": "features_dossier_parser_dossierrules",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L25",
+      "weight": 0.8,
+      "source": "features_model_pipeline_triagepreprocessor",
+      "target": "features_dossier_parser_dossierrules",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L25",
+      "weight": 0.8,
+      "source": "features_model_pipeline_triagemodeltrainer",
+      "target": "features_dossier_parser_dossierrules",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "source": "tests_init_testdossierparser",
+      "target": "features_dossier_parser_dossierrules",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "source": "tests_init_testpreprocessor",
+      "target": "features_dossier_parser_dossierrules",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "source": "tests_init_testcostweights",
+      "target": "features_dossier_parser_dossierrules",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "source": "tests_init_testmodeltrainer",
+      "target": "features_dossier_parser_dossierrules",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "source": "tests_init_testtriagereport",
+      "target": "features_dossier_parser_dossierrules",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "features_dossier_parser_rationale_56",
+      "target": "features_dossier_parser_dossierrules_get_cost_matrix",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/dossier_parser.py",
+      "source_location": "L96",
+      "weight": 1.0,
+      "source": "features_dossier_parser_rationale_96",
+      "target": "features_dossier_parser_parse_dossier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "tests_init_rules",
+      "target": "features_dossier_parser_parse_dossier"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser_test_defaults_on_empty",
+      "target": "features_dossier_parser_parse_dossier"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "features_report_generator_py",
+      "target": "features_report_generator_casescore",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "features_report_generator_py",
+      "target": "features_report_generator_triagereportgenerator",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "features_report_generator_rationale_1",
+      "target": "features_report_generator_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "features_report_generator_casescore",
+      "target": "features_report_generator_casescore_to_dict",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L124",
+      "weight": 1.0,
+      "source": "features_report_generator_triagereportgenerator_score",
+      "target": "features_report_generator_casescore",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "features_report_generator_rationale_23",
+      "target": "features_report_generator_casescore",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L158",
+      "weight": 1.0,
+      "source": "features_report_generator_triagereportgenerator_write_json",
+      "target": "features_report_generator_casescore_to_dict",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "features_report_generator_triagereportgenerator",
+      "target": "features_report_generator_triagereportgenerator_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "features_report_generator_triagereportgenerator",
+      "target": "features_report_generator_triagereportgenerator_score",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L141",
+      "weight": 1.0,
+      "source": "features_report_generator_triagereportgenerator",
+      "target": "features_report_generator_triagereportgenerator_write_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L167",
+      "weight": 1.0,
+      "source": "features_report_generator_triagereportgenerator",
+      "target": "features_report_generator_triagereportgenerator_write_csv",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L188",
+      "weight": 1.0,
+      "source": "features_report_generator_triagereportgenerator",
+      "target": "features_report_generator_triagereportgenerator_plot_diagnostics",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "features_report_generator_rationale_49",
+      "target": "features_report_generator_triagereportgenerator",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "source": "tests_init_testdossierparser",
+      "target": "features_report_generator_triagereportgenerator",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "source": "tests_init_testpreprocessor",
+      "target": "features_report_generator_triagereportgenerator",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "source": "tests_init_testcostweights",
+      "target": "features_report_generator_triagereportgenerator",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "source": "tests_init_testmodeltrainer",
+      "target": "features_report_generator_triagereportgenerator",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "source": "tests_init_testtriagereport",
+      "target": "features_report_generator_triagereportgenerator",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L312",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport_get_scored",
+      "target": "features_report_generator_triagereportgenerator"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "features_report_generator_rationale_62",
+      "target": "features_report_generator_triagereportgenerator_score",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L142",
+      "weight": 1.0,
+      "source": "features_report_generator_rationale_142",
+      "target": "features_report_generator_triagereportgenerator_write_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/report_generator.py",
+      "source_location": "L189",
+      "weight": 1.0,
+      "source": "features_report_generator_rationale_189",
+      "target": "features_report_generator_triagereportgenerator_plot_diagnostics",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "features_model_pipeline_py",
+      "target": "features_model_pipeline_triagepreprocessor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "features_model_pipeline_py",
+      "target": "features_model_pipeline_compute_cost_weights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L174",
+      "weight": 1.0,
+      "source": "features_model_pipeline_py",
+      "target": "features_model_pipeline_triagemodeltrainer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "features_model_pipeline_rationale_1",
+      "target": "features_model_pipeline_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagepreprocessor",
+      "target": "features_model_pipeline_triagepreprocessor_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagepreprocessor",
+      "target": "features_model_pipeline_triagepreprocessor_fit_transform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagepreprocessor",
+      "target": "features_model_pipeline_triagepreprocessor_transform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L116",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagepreprocessor",
+      "target": "features_model_pipeline_triagepreprocessor_encode_labels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagepreprocessor",
+      "target": "features_model_pipeline_triagepreprocessor_apply_dossier_params",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L183",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer_init",
+      "target": "features_model_pipeline_triagepreprocessor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "features_model_pipeline_rationale_35",
+      "target": "features_model_pipeline_triagepreprocessor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "source": "tests_init_testdossierparser",
+      "target": "features_model_pipeline_triagepreprocessor",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "source": "tests_init_testpreprocessor",
+      "target": "features_model_pipeline_triagepreprocessor",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "source": "tests_init_testcostweights",
+      "target": "features_model_pipeline_triagepreprocessor",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "source": "tests_init_testmodeltrainer",
+      "target": "features_model_pipeline_triagepreprocessor",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "source": "tests_init_testtriagereport",
+      "target": "features_model_pipeline_triagepreprocessor",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L182",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor_test_fit_transform_shape",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L188",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor_test_excludes_features",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L194",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor_test_labels_encoded_correctly",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L200",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor_test_transform_consistent",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L209",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor_test_exception_override",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L215",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor_test_output_float64",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L241",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer_test_trains_successfully",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L249",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer_test_predicts_valid_labels",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L260",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer_test_cross_validate_returns_metrics",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L270",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer_test_evaluate_returns_metrics",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L281",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer_test_total_cost_nonnegative",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L290",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer_test_different_model_names",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L306",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport_get_scored",
+      "target": "features_model_pipeline_triagepreprocessor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagepreprocessor_fit_transform",
+      "target": "features_model_pipeline_triagepreprocessor_encode_labels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagepreprocessor_fit_transform",
+      "target": "features_model_pipeline_triagepreprocessor_apply_dossier_params",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "features_model_pipeline_rationale_50",
+      "target": "features_model_pipeline_triagepreprocessor_fit_transform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagepreprocessor_transform",
+      "target": "features_model_pipeline_triagepreprocessor_encode_labels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagepreprocessor_transform",
+      "target": "features_model_pipeline_triagepreprocessor_apply_dossier_params",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "features_model_pipeline_rationale_97",
+      "target": "features_model_pipeline_triagepreprocessor_transform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L117",
+      "weight": 1.0,
+      "source": "features_model_pipeline_rationale_117",
+      "target": "features_model_pipeline_triagepreprocessor_encode_labels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "features_model_pipeline_rationale_123",
+      "target": "features_model_pipeline_triagepreprocessor_apply_dossier_params",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L223",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer_train",
+      "target": "features_model_pipeline_compute_cost_weights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L256",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer_train_best",
+      "target": "features_model_pipeline_compute_cost_weights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L294",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer_cross_validate_model",
+      "target": "features_model_pipeline_compute_cost_weights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L147",
+      "weight": 1.0,
+      "source": "features_model_pipeline_rationale_147",
+      "target": "features_model_pipeline_compute_cost_weights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L224",
+      "weight": 1.0,
+      "source": "tests_init_testcostweights_test_output_length",
+      "target": "features_model_pipeline_compute_cost_weights"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L229",
+      "weight": 1.0,
+      "source": "tests_init_testcostweights_test_critical_higher_weight",
+      "target": "features_model_pipeline_compute_cost_weights"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L234",
+      "weight": 1.0,
+      "source": "tests_init_testcostweights_test_all_positive",
+      "target": "features_model_pipeline_compute_cost_weights"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L179",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer",
+      "target": "features_model_pipeline_triagemodeltrainer_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L185",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer",
+      "target": "features_model_pipeline_triagemodeltrainer_get_candidates",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L211",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer",
+      "target": "features_model_pipeline_triagemodeltrainer_train",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L245",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer",
+      "target": "features_model_pipeline_triagemodeltrainer_train_best",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L283",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer",
+      "target": "features_model_pipeline_triagemodeltrainer_cross_validate_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L315",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer",
+      "target": "features_model_pipeline_triagemodeltrainer_evaluate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L175",
+      "weight": 1.0,
+      "source": "features_model_pipeline_rationale_175",
+      "target": "features_model_pipeline_triagemodeltrainer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "source": "tests_init_testdossierparser",
+      "target": "features_model_pipeline_triagemodeltrainer",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "source": "tests_init_testpreprocessor",
+      "target": "features_model_pipeline_triagemodeltrainer",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "source": "tests_init_testcostweights",
+      "target": "features_model_pipeline_triagemodeltrainer",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "source": "tests_init_testmodeltrainer",
+      "target": "features_model_pipeline_triagemodeltrainer",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "source": "tests_init_testtriagereport",
+      "target": "features_model_pipeline_triagemodeltrainer",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L243",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer_test_trains_successfully",
+      "target": "features_model_pipeline_triagemodeltrainer"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L252",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer_test_predicts_valid_labels",
+      "target": "features_model_pipeline_triagemodeltrainer"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L262",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer_test_cross_validate_returns_metrics",
+      "target": "features_model_pipeline_triagemodeltrainer"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L272",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer_test_evaluate_returns_metrics",
+      "target": "features_model_pipeline_triagemodeltrainer"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L283",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer_test_total_cost_nonnegative",
+      "target": "features_model_pipeline_triagemodeltrainer"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L293",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer_test_different_model_names",
+      "target": "features_model_pipeline_triagemodeltrainer"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/__init__.py",
+      "source_location": "L309",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport_get_scored",
+      "target": "features_model_pipeline_triagemodeltrainer"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L218",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer_train",
+      "target": "features_model_pipeline_triagemodeltrainer_get_candidates",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L255",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer_train_best",
+      "target": "features_model_pipeline_triagemodeltrainer_get_candidates",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L281",
+      "weight": 1.0,
+      "source": "features_model_pipeline_triagemodeltrainer_train_best",
+      "target": "features_model_pipeline_triagemodeltrainer_train",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L217",
+      "weight": 1.0,
+      "source": "features_model_pipeline_rationale_217",
+      "target": "features_model_pipeline_triagemodeltrainer_train",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L251",
+      "weight": 1.0,
+      "source": "features_model_pipeline_rationale_251",
+      "target": "features_model_pipeline_triagemodeltrainer_train_best",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L289",
+      "weight": 1.0,
+      "source": "features_model_pipeline_rationale_289",
+      "target": "features_model_pipeline_triagemodeltrainer_cross_validate_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "features/model_pipeline.py",
+      "source_location": "L320",
+      "weight": 1.0,
+      "source": "features_model_pipeline_rationale_320",
+      "target": "features_model_pipeline_triagemodeltrainer_evaluate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/generate_fixtures.py",
+      "source_location": "L115",
+      "weight": 1.0,
+      "source": "scripts_generate_fixtures_py",
+      "target": "scripts_generate_fixtures_make_case",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/generate_fixtures.py",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "scripts_generate_fixtures_py",
+      "target": "scripts_generate_fixtures_write_csv",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "tests_init_py",
+      "target": "tests_init_make_df",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "tests_init_py",
+      "target": "tests_init_rules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "tests_init_py",
+      "target": "tests_init_train_df",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "tests_init_py",
+      "target": "tests_init_test_df",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "tests_init_py",
+      "target": "tests_init_testdossierparser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L179",
+      "weight": 1.0,
+      "source": "tests_init_py",
+      "target": "tests_init_testpreprocessor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L220",
+      "weight": 1.0,
+      "source": "tests_init_py",
+      "target": "tests_init_testcostweights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L238",
+      "weight": 1.0,
+      "source": "tests_init_py",
+      "target": "tests_init_testmodeltrainer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L303",
+      "weight": 1.0,
+      "source": "tests_init_py",
+      "target": "tests_init_testtriagereport",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_init_rationale_1",
+      "target": "tests_init_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "tests_init_train_df",
+      "target": "tests_init_make_df",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L94",
+      "weight": 1.0,
+      "source": "tests_init_test_df",
+      "target": "tests_init_make_df",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L206",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor_test_exception_override",
+      "target": "tests_init_make_df",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_label_precedence",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L109",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_normalization_method",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_normalization_params",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L116",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_fn_penalty",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_fp_penalty",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_critical_threshold",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_high_threshold",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_medium_threshold",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L131",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_feature_weights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_excluded_features",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L139",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_exception_patterns",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L142",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_exception_label",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L145",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_parses_min_f1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L148",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_defaults_on_empty",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L153",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_rules_extracted_count",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L156",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_cost_matrix_asymmetric",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L161",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_cost_matrix_diagonal_zero",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L166",
+      "weight": 1.0,
+      "source": "tests_init_testdossierparser",
+      "target": "tests_init_testdossierparser_test_to_dict_complete",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L181",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor",
+      "target": "tests_init_testpreprocessor_test_fit_transform_shape",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L187",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor",
+      "target": "tests_init_testpreprocessor_test_excludes_features",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L193",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor",
+      "target": "tests_init_testpreprocessor_test_labels_encoded_correctly",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L199",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor",
+      "target": "tests_init_testpreprocessor_test_transform_consistent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L205",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor",
+      "target": "tests_init_testpreprocessor_test_exception_override",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L214",
+      "weight": 1.0,
+      "source": "tests_init_testpreprocessor",
+      "target": "tests_init_testpreprocessor_test_output_float64",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L222",
+      "weight": 1.0,
+      "source": "tests_init_testcostweights",
+      "target": "tests_init_testcostweights_test_output_length",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L227",
+      "weight": 1.0,
+      "source": "tests_init_testcostweights",
+      "target": "tests_init_testcostweights_test_critical_higher_weight",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L232",
+      "weight": 1.0,
+      "source": "tests_init_testcostweights",
+      "target": "tests_init_testcostweights_test_all_positive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L240",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer",
+      "target": "tests_init_testmodeltrainer_test_trains_successfully",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L248",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer",
+      "target": "tests_init_testmodeltrainer_test_predicts_valid_labels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L259",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer",
+      "target": "tests_init_testmodeltrainer_test_cross_validate_returns_metrics",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L269",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer",
+      "target": "tests_init_testmodeltrainer_test_evaluate_returns_metrics",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L280",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer",
+      "target": "tests_init_testmodeltrainer_test_total_cost_nonnegative",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L289",
+      "weight": 1.0,
+      "source": "tests_init_testmodeltrainer",
+      "target": "tests_init_testmodeltrainer_test_different_model_names",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L305",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport",
+      "target": "tests_init_testtriagereport_get_scored",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L315",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport",
+      "target": "tests_init_testtriagereport_test_scores_all_cases",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L319",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport",
+      "target": "tests_init_testtriagereport_test_sorted_by_priority_descending",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L324",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport",
+      "target": "tests_init_testtriagereport_test_priority_between_0_and_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L329",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport",
+      "target": "tests_init_testtriagereport_test_valid_triage_decisions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L335",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport",
+      "target": "tests_init_testtriagereport_test_class_probabilities_sum_to_one",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L341",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport",
+      "target": "tests_init_testtriagereport_test_to_dict_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L348",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport",
+      "target": "tests_init_testtriagereport_test_write_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L360",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport",
+      "target": "tests_init_testtriagereport_test_write_csv",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L316",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport_test_scores_all_cases",
+      "target": "tests_init_testtriagereport_get_scored",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L320",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport_test_sorted_by_priority_descending",
+      "target": "tests_init_testtriagereport_get_scored",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L325",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport_test_priority_between_0_and_1",
+      "target": "tests_init_testtriagereport_get_scored",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L330",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport_test_valid_triage_decisions",
+      "target": "tests_init_testtriagereport_get_scored",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L336",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport_test_class_probabilities_sum_to_one",
+      "target": "tests_init_testtriagereport_get_scored",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L342",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport_test_to_dict_schema",
+      "target": "tests_init_testtriagereport_get_scored",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L349",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport_test_write_json",
+      "target": "tests_init_testtriagereport_get_scored",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/__init__.py",
+      "source_location": "L361",
+      "weight": 1.0,
+      "source": "tests_init_testtriagereport_test_write_csv",
+      "target": "tests_init_testtriagereport_get_scored",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "triage_sklearn_readme_cost_sensitive_triage_trainer_scikit_learn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "triage_sklearn_readme_cost_sensitive_triage_trainer_scikit_learn",
+      "target": "triage_sklearn_readme_why_this_exists",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "triage_sklearn_readme_cost_sensitive_triage_trainer_scikit_learn",
+      "target": "triage_sklearn_readme_milestones",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "triage_sklearn_readme_cost_sensitive_triage_trainer_scikit_learn",
+      "target": "triage_sklearn_readme_quickstart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "triage_sklearn_readme_cost_sensitive_triage_trainer_scikit_learn",
+      "target": "triage_sklearn_readme_outputs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "triage_sklearn_readme_cost_sensitive_triage_trainer_scikit_learn",
+      "target": "triage_sklearn_readme_architecture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "triage_sklearn_readme_cost_sensitive_triage_trainer_scikit_learn",
+      "target": "triage_sklearn_readme_cost_sensitive_learning_approach",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "triage_sklearn_readme_cost_sensitive_triage_trainer_scikit_learn",
+      "target": "triage_sklearn_readme_medisense_ai_connection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "triage_sklearn_readme_cost_sensitive_triage_trainer_scikit_learn",
+      "target": "triage_sklearn_readme_portfolio_positioning",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "triage_sklearn_readme_quickstart",
+      "target": "triage_sklearn_readme_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "triage_sklearn_readme_outputs",
+      "target": "triage_sklearn_readme_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "triage_sklearn_readme_architecture",
+      "target": "triage_sklearn_readme_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "claude_md",
+      "target": "triage_sklearn_claude_claude_md",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "triage_sklearn_claude_claude_md",
+      "target": "triage_sklearn_claude_project_overview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "triage_sklearn_claude_claude_md",
+      "target": "triage_sklearn_claude_commands",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "triage_sklearn_claude_claude_md",
+      "target": "triage_sklearn_claude_architecture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "triage_sklearn_claude_claude_md",
+      "target": "triage_sklearn_claude_design_constraints",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "triage_sklearn_claude_commands",
+      "target": "triage_sklearn_claude_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "triage_sklearn_claude_commands",
+      "target": "triage_sklearn_claude_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "triage_sklearn_claude_commands",
+      "target": "triage_sklearn_claude_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "triage_sklearn_claude_architecture",
+      "target": "triage_sklearn_claude_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "triage_sklearn_claude_architecture",
+      "target": "triage_sklearn_claude_key_modules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "triage_sklearn_claude_architecture",
+      "target": "triage_sklearn_claude_outputs_in_output_directory",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

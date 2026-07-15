@@ -1,0 +1,9 @@
+.planning/
+graphify-out/
+results/
+fixtures/
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+.git/
