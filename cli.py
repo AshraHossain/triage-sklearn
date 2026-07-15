@@ -173,9 +173,9 @@ def main() -> int:
     print(f"  Test F1 (wtd):  {test_metrics['f1_weighted']:.4f}")
     print(f"  Total Cost:     {test_metrics['total_cost']:.2f}")
     print(f"  Cases scored:   {len(scores)}")
-    print(f"  Top case:       {scores[0].case_id} → {scores[0].predicted_label} "
+    print(f"  Top case:       {scores[0].case_id} -> {scores[0].predicted_label} "
           f"(priority={scores[0].triage_priority:.3f})")
-    print(f"\n  Outputs → {output_dir}/")
+    print(f"\n  Outputs -> {output_dir}/")
     print(f"    extracted_config.json")
     print(f"    cv_metrics.json / test_metrics.json")
     print(f"    triage_model.pkl")

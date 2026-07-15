@@ -133,11 +133,11 @@ def make_case(label, seed):
 
 
 def write_csv(path, records):
-    with open(path, "w", newline="") as f:
+    with open(path, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=list(records[0].keys()))
         writer.writeheader()
         writer.writerows(records)
-    print(f"Written {len(records)} records → {path}")
+    print(f"Written {len(records)} records -> {path}")
 
 
 train = [make_case(rng.choices(LABELS, weights=WEIGHTS)[0], i*7+100) for i in range(400)]
