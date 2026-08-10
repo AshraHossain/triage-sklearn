@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# UV
+uv.lock.bak
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Type checking
+.mypy_cache/
+.pyright/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pipeline outputs
+results/
+*.db
+*.sqlite3
+logs/
+*.log
+
+# Generated fixtures (created by scripts/generate_fixtures.py)
+fixtures/
+
+# Local tooling artifacts (generated, not source)
+graphify-out/
+.claude/settings.local.json
