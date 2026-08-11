@@ -17,11 +17,15 @@ Python + scikit-learn + calibrated probabilities + proper diagnostics.
    sample weighting, cross-validation, probability calibration
 3. **Generate Triage Report** — Ranked JSON + CSV + diagnostic plots
 
+## Framework
+
+This project follows SuperClaude Framework conventions — see [PLANNING.md](PLANNING.md) for architecture and [TASK.md](TASK.md) for priorities. Contributions welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Quickstart
 
 ```bash
-pip install -r requirements.txt
-python scripts/generate_fixtures.py
+uv sync
+uv run python scripts/generate_fixtures.py
 
 python cli.py \
   --dossier fixtures/dossier.txt \
@@ -32,7 +36,7 @@ python cli.py \
   --cv      5 \
   --plot
 
-pytest tests/ -v
+uv run pytest tests/ -v
 ```
 
 ## Outputs
@@ -83,3 +87,7 @@ This project demonstrates:
 - Cost-sensitive learning with asymmetric penalty encoding
 - Production-grade code: calibration, cross-validation, diagnostics
 - Safety-critical framing aligned with DO-178C / 21 CFR Part 11 background
+
+## License
+
+Proprietary. See [LICENSE](LICENSE). All rights reserved.

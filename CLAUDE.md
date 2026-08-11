@@ -10,8 +10,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **Setup:**
 ```bash
-pip install -r requirements.txt
-python scripts/generate_fixtures.py   # generates fixtures/dossier.txt, train.csv, test.csv
+uv sync
+uv run python scripts/generate_fixtures.py   # generates fixtures/dossier.txt, train.csv, test.csv
 ```
 
 **Run end-to-end:**
@@ -29,10 +29,14 @@ python cli.py \
 
 **Run tests:**
 ```bash
-pytest tests/ -v
-pytest tests/ -v -k "TestDossierParser"   # single test class
-pytest tests/ -v -k "test_label_encoding"  # single test
+uv run pytest tests/ -v
+uv run pytest tests/ -v -k "TestDossierParser"   # single test class
+uv run pytest tests/ -v -k "test_label_encoding"  # single test
 ```
+
+## Framework
+
+This project follows the SuperClaude Framework structure adopted across the portfolio — see [PLANNING.md](PLANNING.md) for architecture and [TASK.md](TASK.md) for priorities. Dependencies are managed with UV (`pyproject.toml` + `uv.lock`), not pip/requirements.txt directly.
 
 ## Architecture
 
