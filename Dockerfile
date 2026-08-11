@@ -2,14 +2,16 @@ FROM python:3.11-slim
 
 WORKDIR /app
 
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+COPY pyproject.toml uv.lock ./
+COPY --from=ghcr.io/astral-sh/uv:0.12.1 /uv /uvx /bin/
+RUN uv sync --frozen --no-install-project
 
 COPY . .
+RUN uv sync --frozen
 
-RUN python scripts/generate_fixtures.py
+RUN uv run python scripts/generate_fixtures.py
 
-CMD ["python", "cli.py", \
+CMD ["uv", "run", "python", "cli.py", \
      "--dossier", "fixtures/dossier.txt", \
      "--train",   "fixtures/train.csv", \
      "--test",    "fixtures/test.csv", \
